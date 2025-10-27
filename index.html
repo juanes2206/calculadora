@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Estético</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <main class="main-wrapper">
+        <!-- Columna de la Calculadora (código existente) -->
+        <div class="container">
+            <div class="top-bar">
+                <button id="darkModeToggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i> / <i class="fas fa-sun"></i>
+                </button>
+                <a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" download="ejemplo-documento.pdf" id="downloadPdfButton" class="theme-toggle">
+                    <i class="fas fa-download"></i> PDF
+                </a>
+            </div>
+            
+            <div class="calculator">
+                <div class="display">
+                    <input type="text" id="result" placeholder="0" readonly>
+                </div>
+                <div class="keys">
+                    <button class="operator" data-action="clear">C</button>
+                    <button class="operator" data-action="delete">DEL</button>
+                    <button class="operator" data-value="%">%</button>
+                    <button class="operator" data-value="/">÷</button>
+                    <button data-value="7">7</button>
+                    <button data-value="8">8</button>
+                    <button data-value="9">9</button>
+                    <button class="operator" data-value="*">×</button>
+                    <button data-value="4">4</button>
+                    <button data-value="5">5</button>
+                    <button data-value="6">6</button>
+                    <button class="operator" data-value="-">-</button>
+                    <button data-value="1">1</button>
+                    <button data-value="2">2</button>
+                    <button data-value="3">3</button>
+                    <button class="operator" data-value="+">+</button>
+                    <button data-value="0">0</button>
+                    <button data-value=".">.</button>
+                    <button class="equal" data-action="calculate">=</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Nueva Columna de la Lista de Tareas -->
+        <div class="todo-container">
+            <h2>Lista de Tareas</h2>
+            <div class="todo-input-container">
+                <input type="text" id="todoInput" placeholder="Añadir nueva tarea...">
+                <button id="addTodoBtn">+</button>
+            </div>
+            <ul id="todoList">
+                <!-- Las tareas se añadirán aquí con JavaScript -->
+            </ul>
+        </div>
+    </main>
+
+    <script src="main.js" defer></script>
+</body>
+</html>
